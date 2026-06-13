@@ -4,3 +4,15 @@ La parte de guardar la información a travez de un archivo .txt me ayudó la IA,
 de compilación y la forma en como estructurar el código.
 
 La parte manual que hice fue todo el codeigo de Switch, los cases
+
+1. ¿Qué error tiene el código?
+Da error porque la variable tipo no tiene ningún valor asignado y el programa intenta usarla.
+
+2. ¿Cómo mejoraría la clase Mascota?
+Haría que los atributos no sean públicos para proteger mejor los datos.
+
+3. ¿Por qué usar una clase y no una struct?
+Porque una mascota es un objeto que puede tener varios datos y funciones, por lo que una clase es más adecuada.
+
+4. ¿Cómo usaría ToString()?
+Lo usaría para mostrar el nombre, la edad y el tipo de la mascota en un solo mensaj
