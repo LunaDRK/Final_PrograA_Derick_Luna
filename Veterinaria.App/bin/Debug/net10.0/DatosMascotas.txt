@@ -1,0 +1,2 @@
+Spike,Perro,8,Derick,12
+Bolt,Gato,5,Felix,15

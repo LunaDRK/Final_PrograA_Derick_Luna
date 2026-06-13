@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Veterinaria.App/1.0.0": {
+        "dependencies": {
+          "Veterinaria.Modelos": "1.0.0"
+        },
+        "runtime": {
+          "Veterinaria.App.dll": {}
+        }
+      },
+      "Veterinaria.Modelos/1.0.0": {
+        "runtime": {
+          "Veterinaria.Modelos.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Veterinaria.App/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Veterinaria.Modelos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
